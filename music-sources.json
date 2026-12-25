@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-12-26",
-  "note": "清风工具箱 2.6 云端音源清单：应用按顺序读本文件，仅保存 URL 与元信息，脚本在点击时实时下载。字段：id/name/version/author/license/platforms/note/urls/recommended。id 不以 lx_cloud_ 开头时应用会自动补前缀。",
+  "note": "清风工具箱 2.6 云端音源清单：应用按顺序读本文件，仅保存 URL 与元信息，脚本在点击时实时下载。字段：id/name/version/author/license/platforms/note/urls/sha256/recommended。sha256 为脚本全文（UTF-8）的 SHA-256，应用下载后先比对再落盘，不一致直接判失败。",
   "sources": [
     {
       "id": "lx_cloud_stellarwave",
@@ -15,7 +15,8 @@
         "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/stellarwave-v4.0.2.js",
         "https://cdn.jsdelivr.net/gh/xzh767/lxmusic-source-all@main/stellarwave-v4.0.2.js"
       ],
-      "recommended": true
+      "recommended": true,
+      "sha256": "d186346cec8f813dc447bebcc4d5a29a5ad41f62c90102edb196d67cc870eaf2"
     },
     {
       "id": "lx_cloud_molan",
@@ -29,7 +30,8 @@
         "https://raw.githubusercontent.com/baiji6/molanyinyueyuan/main/墨澜音乐源v2.4.0.js",
         "https://cdn.jsdelivr.net/gh/baiji6/molanyinyueyuan@main/墨澜音乐源v2.4.0.js"
       ],
-      "recommended": true
+      "recommended": true,
+      "sha256": "0caf26e8d20b6546c0487c7f69701926b52140f3c0be5138580d7ceddfc8cc2e"
     },
     {
       "id": "lx_cloud_molan_old",
@@ -43,7 +45,8 @@
         "https://raw.githubusercontent.com/baiji6/molanyinyueyuan/main/墨澜音乐源v2.3.0.js",
         "https://cdn.jsdelivr.net/gh/baiji6/molanyinyueyuan@main/墨澜音乐源v2.3.0.js"
       ],
-      "recommended": false
+      "recommended": false,
+      "sha256": "9667af5501684e6948d8a24d20269cc90af6aa0fc196f2e6b8534f82ef053dd2"
     }
   ]
 }
