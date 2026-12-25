@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "updated": "2026-12-26",
+  "note": "清风工具箱 2.6 云端音源清单：应用按顺序读本文件，仅保存 URL 与元信息，脚本在点击时实时下载。字段：id/name/version/author/license/platforms/note/urls/recommended。id 不以 lx_cloud_ 开头时应用会自动补前缀。",
+  "sources": [
+    {
+      "id": "lx_cloud_stellarwave",
+      "name": "星澜聚合音源",
+      "version": "4.0.2",
+      "author": "星澜团队",
+      "license": "MIT",
+      "platforms": "QQ / 网易云 / 酷我 / 酷狗 / 咪咕 / 汽水",
+      "note": "QQ 走落月主线路；含母带 / 全景声 / 汽水音质。酷狗与网易后端 2026-12-26 实测全失败，不承诺可用。",
+      "urls": [
+        "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/stellarwave-v4.0.2.js",
+        "https://cdn.jsdelivr.net/gh/xzh767/lxmusic-source-all@main/stellarwave-v4.0.2.js"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "lx_cloud_molan",
+      "name": "墨澜聚合音源",
+      "version": "2.4.0",
+      "author": "白姬9527",
+      "license": "MIT",
+      "platforms": "QQ / 网易云 / 酷我 / 酷狗 / 咪咕 / 汽水 / JOOX",
+      "note": "仓库当前发布版；QQ 走 QMCv2（返回加密串，需运行时兼容）。",
+      "urls": [
+        "https://raw.githubusercontent.com/baiji6/molanyinyueyuan/main/墨澜音乐源v2.4.0.js",
+        "https://cdn.jsdelivr.net/gh/baiji6/molanyinyueyuan@main/墨澜音乐源v2.4.0.js"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "lx_cloud_molan_old",
+      "name": "墨澜聚合音源（旧版兜底）",
+      "version": "2.3.0",
+      "author": "白姬9527",
+      "license": "MIT",
+      "platforms": "QQ / 网易云 / 酷我 / 酷狗 / 咪咕",
+      "note": "后端条目最全的老版本；新版 QQ 取不到时留作兜底。",
+      "urls": [
+        "https://raw.githubusercontent.com/baiji6/molanyinyueyuan/main/墨澜音乐源v2.3.0.js",
+        "https://cdn.jsdelivr.net/gh/baiji6/molanyinyueyuan@main/墨澜音乐源v2.3.0.js"
+      ],
+      "recommended": false
+    }
+  ]
+}
