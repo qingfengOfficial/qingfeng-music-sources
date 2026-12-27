@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-12-26",
-  "note": "清风工具箱 2.6 云端音源清单：应用按顺序读本文件，仅保存 URL 与元信息，脚本在点击时实时下载。字段：id/name/version/author/license/platforms/note/urls/sha256/recommended/added/risk。added 为收录日期 YYYY-MM-DD，应用按它倒序列出供用户自选；risk 为可选风险标注（混淆/许可未声明等），应用原样红字显示。sha256 为脚本全文（UTF-8）的 SHA-256，应用下载后先比对再落盘，不一致直接判失败。",
+  "updated": "2026-12-28",
+  "note": "清风工具箱 2.6 云端音源清单：应用实时读取本文件并从下方 URL 下载脚本。added 为收录日期 YYYY-MM-DD，应用按它倒序排列供用户自选；risk 为可选风险标注（混淆/许可未声明等），应用红字显示。sha256 为脚本全文（UTF-8）的 SHA-256，应用下载后先比对再落盘，不一致直接判失败；清单由 music-sources.json.sig 分离签名（ECDSA P-256），验签失败直接回退内置兜底。本仓库 sources/ 下为用户提供并授权存放的 LX 音源脚本，版权与许可归原作者，原头部声明保持原样。",
   "sources": [
     {
       "id": "lx_cloud_stellarwave",
@@ -10,28 +10,164 @@
       "author": "星澜团队",
       "license": "MIT",
       "platforms": "QQ / 网易云 / 酷我 / 酷狗 / 咪咕 / 汽水",
-      "note": "QQ 走落月主线路；含母带 / 全景声 / 汽水音质。酷狗与网易后端 2026-12-26 实测全失败，不承诺可用。",
+      "note": "星澜 v4.0.2 与墨澜 2.3.6 融合版；QQ 走落月主线路，含母带 / 全景声 / 汽水。后端可用性随时间变化。",
       "urls": [
-        "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/stellarwave-v4.0.2.js",
-        "https://cdn.jsdelivr.net/gh/xzh767/lxmusic-source-all@main/stellarwave-v4.0.2.js"
+        "https://raw.githubusercontent.com/qingfengOfficial/qingfeng-music-sources/main/sources/stellarwave-v4.0.2.js",
+        "https://cdn.jsdelivr.net/gh/qingfengOfficial/qingfeng-music-sources@main/sources/stellarwave-v4.0.2.js"
       ],
       "recommended": true,
       "sha256": "d186346cec8f813dc447bebcc4d5a29a5ad41f62c90102edb196d67cc870eaf2",
       "added": "2026-12-26"
     },
     {
-      "id": "lx_cloud_molan",
+      "id": "lx_cloud_molan_241",
       "name": "墨澜聚合音源",
+      "version": "2.4.1",
+      "author": "白姬9527",
+      "license": "MIT",
+      "platforms": "QQ / 网易云 / 酷我 / 酷狗 / 咪咕 / 汽水",
+      "note": "全平台支持 FLAC，QQ/网易云/酷我/酷狗/咪咕支持母带，新增汽水音乐；2026-12-02 修复网易云。",
+      "urls": [
+        "https://raw.githubusercontent.com/qingfengOfficial/qingfeng-music-sources/main/sources/molan-v2.4.1.js",
+        "https://cdn.jsdelivr.net/gh/qingfengOfficial/qingfeng-music-sources@main/sources/molan-v2.4.1.js"
+      ],
+      "recommended": true,
+      "sha256": "b96f42afb57bf53af332d1777d07c0eca1fa7f800ab4de25abc1024e58458a4a",
+      "added": "2026-12-26",
+      "risk": "脚本经混淆保护，无法逐行审计；应用仅从本仓库清单获取并核对 sha256。"
+    },
+    {
+      "id": "lx_cloud_qixian",
+      "name": "栖弦Dev1.1.2蛊",
+      "version": "1.1.2",
+      "author": "未署名",
+      "license": "未声明",
+      "platforms": "全平台多源",
+      "note": "作者标注「橘子·最后更新 2026-11-19」；全平台多源，内置多组接口凭据。",
+      "urls": [
+        "https://raw.githubusercontent.com/qingfengOfficial/qingfeng-music-sources/main/sources/qixian-dev-1.1.2.js",
+        "https://cdn.jsdelivr.net/gh/qingfengOfficial/qingfeng-music-sources@main/sources/qixian-dev-1.1.2.js"
+      ],
+      "recommended": true,
+      "sha256": "42c54cfcee9519e5057bb08b9d56855b977d343f29c6867b1421c516e4922004",
+      "added": "2026-12-26",
+      "risk": "许可未声明，含硬编码接口凭据；接口可能随时失效。"
+    },
+    {
+      "id": "lx_cloud_universe",
+      "name": "宇宙音源",
+      "version": "1.0.3",
+      "author": "Toskysun",
+      "license": "未声明",
+      "platforms": "QQ / 网易云 / 酷我 / 酷狗 / 咪咕 / 汽水",
+      "note": "支持五大平台与汽水音乐；作者自述为聚合多源。",
+      "urls": [
+        "https://raw.githubusercontent.com/qingfengOfficial/qingfeng-music-sources/main/sources/universe-v1.0.3.js",
+        "https://cdn.jsdelivr.net/gh/qingfengOfficial/qingfeng-music-sources@main/sources/universe-v1.0.3.js"
+      ],
+      "recommended": false,
+      "sha256": "c70be899dd537e2865d499dc907a6344cbed3ec48dce35f172eeaf205f1f6c71",
+      "added": "2026-12-26",
+      "risk": "许可未声明。"
+    },
+    {
+      "id": "lx_cloud_yuxi_final",
+      "name": "屿溪-终章",
+      "version": "0.0.0",
+      "author": "屿溪",
+      "license": "未声明",
+      "platforms": "四平台母带 + 咪咕 24bit",
+      "note": "公益音源；作者注明支持四平台母带与咪咕 24bit，咪咕接口来自星海音乐源。",
+      "urls": [
+        "https://raw.githubusercontent.com/qingfengOfficial/qingfeng-music-sources/main/sources/yuxi-final.js",
+        "https://cdn.jsdelivr.net/gh/qingfengOfficial/qingfeng-music-sources@main/sources/yuxi-final.js"
+      ],
+      "recommended": false,
+      "sha256": "b45e05b8c043f0e715f9856ea400707bdf131b9c05b5014e1de9d0821a9972a7",
+      "added": "2026-12-26",
+      "risk": "许可未声明；代码经混淆，且作者注明接口为私下分享。"
+    },
+    {
+      "id": "lx_cloud_hyw_beta",
+      "name": "HYWmusic_beta_公益测试",
+      "version": "0.74.0",
+      "author": "Ryn",
+      "license": "MIT",
+      "platforms": "酷我 / 酷狗 / QQ / 网易云 / 咪咕",
+      "note": "公益测试版；支持 128k/320k/flac/母带/全景声等音质档位，依赖作者后端。",
+      "urls": [
+        "https://raw.githubusercontent.com/qingfengOfficial/qingfeng-music-sources/main/sources/hywmusic-beta-0.74.0.js",
+        "https://cdn.jsdelivr.net/gh/qingfengOfficial/qingfeng-music-sources@main/sources/hywmusic-beta-0.74.0.js"
+      ],
+      "recommended": false,
+      "sha256": "cc5150108b833a2e1d92a0d43cca7667e571055043c51bcfca1348cca610c681",
+      "added": "2026-12-26",
+      "risk": "依赖第三方后端与更新地址，稳定性不保证。"
+    },
+    {
+      "id": "lx_cloud_kxh",
+      "name": "K×H测试",
+      "version": "1.7.17",
+      "author": "HYW & Koneko",
+      "license": "版权未声明",
+      "platforms": "QQ / 网易云 / 酷我 / 酷狗 / 咪咕",
+      "note": "多源聚合 + 多链路回退，支持 5 大平台，部分接口带加密保护（保留版权头）。",
+      "urls": [
+        "https://raw.githubusercontent.com/qingfengOfficial/qingfeng-music-sources/main/sources/kxh-test-1.7.17.js",
+        "https://cdn.jsdelivr.net/gh/qingfengOfficial/qingfeng-music-sources@main/sources/kxh-test-1.7.17.js"
+      ],
+      "recommended": false,
+      "sha256": "5c0fd239110e4835533d7f289ad895cae2ded3917af501db0650f08f592265ea",
+      "added": "2026-12-26",
+      "risk": "保留版权头、未声明开源许可；代码混淆且含第三方接口凭据，仅作测试，不推荐长期启用。"
+    },
+    {
+      "id": "lx_cloud_changqing",
+      "name": "长青SVIP音源（二改修复版）",
+      "version": "1.2.0",
+      "author": "未署名",
+      "license": "未声明",
+      "platforms": "未声明",
+      "note": "二改修复版；带远端更新地址。",
+      "urls": [
+        "https://raw.githubusercontent.com/qingfengOfficial/qingfeng-music-sources/main/sources/changqing-svip-1.2.0.js",
+        "https://cdn.jsdelivr.net/gh/qingfengOfficial/qingfeng-music-sources@main/sources/changqing-svip-1.2.0.js"
+      ],
+      "recommended": false,
+      "sha256": "48d5fed8b46344e9298d55427382ce573485a264a2ae287ed829e2f2548223e8",
+      "added": "2026-12-26",
+      "risk": "许可与支持平台未声明，代码经混淆，依赖外部更新地址；仅作测试。"
+    },
+    {
+      "id": "lx_cloud_luoxue_vip",
+      "name": "洛雪独家音源 V9",
+      "version": "9",
+      "author": "w",
+      "license": "未声明",
+      "platforms": "未声明",
+      "note": "作者标注后续更新关注公众号；启动时读取服务端下发配置（保留版权头）。",
+      "urls": [
+        "https://raw.githubusercontent.com/qingfengOfficial/qingfeng-music-sources/main/sources/luoxue-vip-v9.js",
+        "https://cdn.jsdelivr.net/gh/qingfengOfficial/qingfeng-music-sources@main/sources/luoxue-vip-v9.js"
+      ],
+      "recommended": false,
+      "sha256": "b20e5d4edaa6f3d3598aca724e179043b40ce287605c8f22f6056061b9ddd266",
+      "added": "2026-12-26",
+      "risk": "保留版权头、未声明开源许可；代码混淆并依赖作者服务端配置，服务可用性不保证。"
+    },
+    {
+      "id": "lx_cloud_molan",
+      "name": "墨澜聚合音源（上游 2.4.0）",
       "version": "2.4.0",
       "author": "白姬9527",
       "license": "MIT",
       "platforms": "QQ / 网易云 / 酷我 / 酷狗 / 咪咕 / 汽水 / JOOX",
-      "note": "仓库当前发布版；QQ 走 QMCv2（返回加密串，需运行时兼容）。",
+      "note": "上游仓库 2.4.0 发布版，保留作兜底；QQ 走 QMCv2（返回加密串，需运行时兼容）。",
       "urls": [
         "https://raw.githubusercontent.com/baiji6/molanyinyueyuan/main/墨澜音乐源v2.4.0.js",
         "https://cdn.jsdelivr.net/gh/baiji6/molanyinyueyuan@main/墨澜音乐源v2.4.0.js"
       ],
-      "recommended": true,
+      "recommended": false,
       "sha256": "0caf26e8d20b6546c0487c7f69701926b52140f3c0be5138580d7ceddfc8cc2e",
       "added": "2026-12-26"
     },
