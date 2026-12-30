@@ -6,6 +6,15 @@
 - 脚本版权与许可归原作者所有，原文件头部的 `@name/@version/@author/@license` 声明保持原样；未声明许可的脚本已在清单 `risk` 字段明确标注。
 - 清单只记录元信息、原始/仓库地址与 sha256；脚本是否可用、是否被作者更新或后端是否失效均不保证，请自行判断。
 
+## 在线监测站（GitHub Pages）
+
+- 地址：<https://qingfengofficial.github.io/qingfeng-music-sources/>
+- 页面把 `music-sources.json` 清单与公开音源监测快照（`status.json`）合并展示：每个音源的可用性、各平台通过情况、最近检测趋势、收录日期与风险提示，支持搜索和按状态筛选。
+- **自动更新**：`.github/workflows/sync-status.yml` 每 4 小时运行一次 `scripts/update_status.py`，抓取监测页并重写 `status.json`；只有状态发生变化时才提交，GitHub Pages 随即重新发布。
+- **清单与脚本变动**仍按原来的签名流程手动提交；自动任务不会修改 `music-sources.json`、`sources/` 或 `.sig`。
+- `status-map.json` 保存「清单 id → 监测页路径」的映射，避免监测页地址 hash 变化或清单重新排序时错配。新导入的监测页音源可用 `python3 scripts/update_status.py --refresh-map anhe_cards.json` 按 sha256 重建映射；不在映射里或没有监测数据的清单条目会显示「暂无监测」。
+- 本地预览：在仓库根目录运行 `python3 -m http.server 8080`，打开 <http://localhost:8080/>。手动同步一次：`python3 scripts/update_status.py`。
+
 ## 应用内读取顺序
 
 1. `https://raw.githubusercontent.com/qingfengOfficial/qingfeng-music-sources/main/music-sources.json`

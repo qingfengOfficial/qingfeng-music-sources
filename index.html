@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1220">
+  <title>清风工具箱 · 云端音源监测站</title>
+  <meta name="description" content="清风工具箱云端音乐音源清单与健康状态监测，实时展示各 LX 音源可用性、平台通过情况与近期检测趋势，每 4 小时自动更新。">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./site.css?v=20261231">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+    <span class="grid-mask"></span>
+  </div>
+
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div class="brand-row">
+        <a class="brand" href="./" aria-label="清风工具箱云端音源监测站首页">
+          <span class="brand-mark">清</span>
+          <span>清风工具箱 <em>·</em> 云端音源</span>
+        </a>
+        <span class="live-pill"><i></i> 每 4 小时自动监测</span>
+      </div>
+
+      <h1>音乐音源<br><span class="grad">状态监测站</span></h1>
+      <p class="lead">汇总云端清单中的 LX 音乐音源，展示可用性、平台通过情况与近期检测趋势。页面随监测快照自动更新，应用端通过清单实时获取最新音源。</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/qingfengOfficial/qingfeng-music-sources" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          GitHub 仓库
+        </a>
+        <button class="btn" id="refresh-btn" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.34 5.66M20 4v7h-7"/></svg>
+          刷新数据
+        </button>
+        <a class="btn btn-ghost" href="./music-sources.json" target="_blank" rel="noopener">查看清单 JSON</a>
+      </div>
+
+      <div class="meta-line" id="meta-line">正在加载清单与监测快照…</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="stat-grid" id="stat-grid" aria-label="音源概览"></section>
+
+    <div class="notice" id="notice" role="status" hidden></div>
+
+    <section class="toolbar" aria-label="搜索与筛选">
+      <label class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr-only">搜索音源</span>
+        <input id="search-input" type="search" placeholder="搜索音源名称、作者、平台或说明…" autocomplete="off" spellcheck="false">
+      </label>
+      <div class="filter-row" id="filter-row" role="group" aria-label="按状态筛选"></div>
+      <label class="sort-field">
+        <span>排序</span>
+        <select id="sort-select" aria-label="排序方式">
+          <option value="default">清单顺序（新收录在前）</option>
+          <option value="status">优先看可用</option>
+          <option value="added">按收录日期</option>
+          <option value="name">按名称</option>
+        </select>
+      </label>
+    </section>
+
+    <div class="list-meta">
+      <span id="result-count">加载中…</span>
+      <span class="legend">
+        <i class="dot ok"></i>可用
+        <i class="dot warn"></i>部分可用
+        <i class="dot bad"></i>未通过
+        <i class="dot error"></i>环境异常
+        <i class="dot muted"></i>暂无监测
+      </span>
+    </div>
+
+    <section class="cards" id="cards" aria-live="polite"></section>
+
+    <div class="empty-state" id="empty-state" hidden>
+      <div class="empty-icon">⌕</div>
+      <h3>没有匹配的音源</h3>
+      <p>换个关键词，或切换上方的状态筛选。</p>
+      <button class="btn" id="clear-filters" type="button">清除筛选</button>
+    </div>
+
+    <section class="about" aria-label="说明">
+      <div class="about-card">
+        <h2>这个页面做什么</h2>
+        <p>把 <code>music-sources.json</code> 云端清单和公开音源监测快照合在一起，让你在导入前就能看清每个音源最近是否可用、各平台通过情况与历史检测趋势。</p>
+        <ul>
+          <li>清单更新后，清风工具箱打开音源面板即可实时获取最新条目，不随 APK 发版。</li>
+          <li>本页每 4 小时自动同步一次监测快照，也可点「刷新数据」获取 GitHub Pages 上的最新文件。</li>
+          <li>页面只展示元信息与状态，不托管、不分发音乐内容。</li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <h2>数据与校验</h2>
+        <p>应用读取清单时会先验证 ECDSA P-256 分离签名，再按清单里的 <code>sha256</code> 校验下载到的脚本；验签失败会整条线路回退到内置兜底清单。</p>
+        <p class="muted">健康状态来自公开监测页的自动检测结果，仅供选择参考，不代表本机网络下的实际播放效果。脚本版权与许可归原作者所有，请遵守对应许可与当地法律法规。</p>
+        <div class="about-links">
+          <a href="https://github.com/qingfengOfficial/qingfeng-music-sources" target="_blank" rel="noopener">qingfengOfficial/qingfeng-music-sources ↗</a>
+          <a href="https://anhe-player.loc.cc/sources/" target="_blank" rel="noopener" id="source-link">监测数据来源 ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>清风工具箱 · 云端音源监测站</span>
+    <span id="footer-meta">—</span>
+  </footer>
+
+  <noscript><div class="noscript">需要启用 JavaScript 才能加载音源清单与监测数据。</div></noscript>
+  <script src="./site.js?v=20261231" defer></script>
+</body>
+</html>
