@@ -43,8 +43,11 @@
 | `sources/kxh-test-1.7.17.js` | K×H测试 | 1.7.17 | 用户提供，保留版权头 |
 | `sources/changqing-svip-1.2.0.js` | 长青SVIP音源（二改修复版） | 1.2.0 | 用户提供，许可未声明，混淆 |
 | `sources/luoxue-vip-v9.js` | 洛雪独家音源 V9 | 9 | 用户提供，许可未声明，混淆 |
+| `sources/fish-music-v1.10.7.js` 等 27 个 | 2026-12-31 新增 | 见清单 | 来自 AnhePlayer 音源监测页（anhe-player.loc.cc/sources）的 LX 音源快照；清单 `note` 记录该站 2026-12-31 检测状态，`source` 记录来源页 |
 
 保留的两条上游兜底：墨澜 2.4.0 / 2.3.0（`baiji6/molanyinyueyuan`，MIT），不复制到本仓库。
+
+> 2026-12-31：从 AnhePlayer 音源监测页抓取了当时展示的 31 个 LX 音源，去重后新增 27 个脚本（`fish_music 1.10.07`、三音源融合 9.9.9、墨澜 2.5.0、六源合一 LX 1.7.6 等），全部写入清单并按 `added=2026-12-31` 排在前面。检测状态仅代表该站当日快照，不代表应用实测。
 
 ## 签名（自 v2.6 R115 起强制）
 
