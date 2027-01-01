@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "source_page": "https://anhe-player.loc.cc/sources/",
-  "checked_at": "2027-01-01 04:07",
+  "checked_at": "2027-01-01 12:07",
   "monitor_total": 31,
   "summary": {
-    "available": 1,
-    "partial": 22,
-    "unavailable": 4,
+    "available": 0,
+    "partial": 24,
+    "unavailable": 3,
     "network_error": 1,
     "unknown": 10
   },
@@ -37,9 +37,9 @@
       "recommended": true,
       "status": "partial",
       "status_label": "部分可用",
-      "score": 4,
+      "score": 5,
       "total": 6,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "三音源融合V9.9.9",
       "anhe_path": "/sources/80d7bb737c.js",
       "download_name": "三音源融合V9.9.9.js",
@@ -47,33 +47,33 @@
       "platforms": [
         {
           "name": "QQ音乐",
-          "state": "fail",
-          "label": "失败",
-          "detail": "QQ音乐 · 拉流失败：HTTP 403"
+          "state": "ok",
+          "label": "1.2s",
+          "detail": "1.2s"
         },
         {
           "name": "网易云",
           "state": "ok",
-          "label": "1.7s",
-          "detail": "1.7s"
+          "label": "2.2s",
+          "detail": "2.2s"
         },
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "1.0s",
-          "detail": "1.0s"
+          "label": "1.1s",
+          "detail": "1.1s"
         },
         {
           "name": "酷我",
           "state": "ok",
-          "label": "3.0s",
-          "detail": "3.0s"
+          "label": "2.6s",
+          "detail": "2.6s"
         },
         {
           "name": "咪咕",
           "state": "ok",
-          "label": "10.3s",
-          "detail": "10.3s"
+          "label": "5.4s",
+          "detail": "5.4s"
         },
         {
           "name": "汽水",
@@ -83,18 +83,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "5/6"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "4/6"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -334,6 +322,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "4/6"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "5/6"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "5/6"
         }
       ]
     },
@@ -363,9 +363,9 @@
       "recommended": false,
       "status": "partial",
       "status_label": "部分可用",
-      "score": 3,
+      "score": 4,
       "total": 6,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "六源合一 LX 自定义源",
       "anhe_path": "/sources/remote/hebijunge.js",
       "download_name": "六源合一 LX 自定义源.js",
@@ -380,26 +380,26 @@
         {
           "name": "网易云",
           "state": "ok",
-          "label": "3.9s",
-          "detail": "3.9s"
+          "label": "9.6s",
+          "detail": "9.6s"
         },
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "3.5s",
-          "detail": "3.5s"
+          "label": "3.2s",
+          "detail": "3.2s"
         },
         {
           "name": "酷我",
-          "state": "fail",
-          "label": "失败",
-          "detail": "酷我 · 取流检测失败"
+          "state": "ok",
+          "label": "15.9s",
+          "detail": "15.9s"
         },
         {
           "name": "咪咕",
-          "state": "network_error",
-          "label": "网络异常",
-          "detail": "取流检测网络失败：ETIMEDOUT"
+          "state": "fail",
+          "label": "失败",
+          "detail": "咪咕 · 取流检测失败"
         },
         {
           "name": "汽水",
@@ -648,6 +648,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "3/6"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/6"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/6"
         }
       ]
     },
@@ -679,25 +691,13 @@
       "status_label": "检测未通过",
       "score": 0,
       "total": 0,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "fish_music",
       "anhe_path": "/sources/remote/fish.js",
       "download_name": "fish_music.js",
       "desc": "交流群组:https://t.me/yus_share",
       "platforms": [],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "4/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "available",
-          "label": "可用",
-          "score": "5/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -937,6 +937,18 @@
           "status": "unavailable",
           "label": "检测未通过",
           "score": "0/0"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "unavailable",
+          "label": "检测未通过",
+          "score": "0/0"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "unavailable",
+          "label": "检测未通过",
+          "score": "0/0"
         }
       ]
     },
@@ -950,7 +962,7 @@
       "status_label": "部分可用",
       "score": 4,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "杰翔聚合音源2.4.9",
       "anhe_path": "/sources/1b70033fc1.js",
       "download_name": "杰翔聚合音源2.4.9.js",
@@ -959,14 +971,14 @@
         {
           "name": "QQ音乐",
           "state": "ok",
-          "label": "2.8s",
-          "detail": "2.8s"
+          "label": "2.7s",
+          "detail": "2.7s"
         },
         {
           "name": "网易云",
           "state": "ok",
-          "label": "2.8s",
-          "detail": "2.8s"
+          "label": "4.0s",
+          "detail": "4.0s"
         },
         {
           "name": "酷我",
@@ -977,14 +989,14 @@
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "302ms",
-          "detail": "302ms"
+          "label": "1.8s",
+          "detail": "1.8s"
         },
         {
           "name": "咪咕",
           "state": "ok",
-          "label": "8.0s",
-          "detail": "8.0s"
+          "label": "12.6s",
+          "detail": "12.6s"
         }
       ],
       "history": [
@@ -1143,6 +1155,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "4/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/5"
         }
       ]
     },
@@ -1154,9 +1178,9 @@
       "recommended": false,
       "status": "partial",
       "status_label": "部分可用",
-      "score": 3,
+      "score": 4,
       "total": 6,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "星海音乐源 v3.2.23",
       "anhe_path": "/sources/c972da8450.js",
       "download_name": "星海音乐源 v3.2.23.js",
@@ -1177,20 +1201,20 @@
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "1.5s",
-          "detail": "1.5s"
+          "label": "1.7s",
+          "detail": "1.7s"
         },
         {
           "name": "酷我",
-          "state": "network_error",
-          "label": "网络异常",
-          "detail": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT"
+          "state": "ok",
+          "label": "2.5s",
+          "detail": "2.5s"
         },
         {
           "name": "咪咕",
           "state": "ok",
-          "label": "3.6s",
-          "detail": "3.6s"
+          "label": "3.0s",
+          "detail": "3.0s"
         },
         {
           "name": "汽水",
@@ -1200,18 +1224,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "4/6"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "4/6"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -1451,6 +1463,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "3/6"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/6"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/6"
         }
       ]
     },
@@ -1462,9 +1486,9 @@
       "recommended": false,
       "status": "partial",
       "status_label": "部分可用",
-      "score": 2,
+      "score": 3,
       "total": 4,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "安妮独家音源 v7.01 洛雪兼容版",
       "anhe_path": "/sources/6b25af84a5.js",
       "download_name": "安妮独家音源 v7.01 洛雪兼容版.js",
@@ -1479,35 +1503,23 @@
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "20.2s",
-          "detail": "20.2s"
+          "label": "7.2s",
+          "detail": "7.2s"
         },
         {
           "name": "QQ音乐",
           "state": "ok",
-          "label": "19.3s",
-          "detail": "19.3s"
+          "label": "19.4s",
+          "detail": "19.4s"
         },
         {
           "name": "网易云",
-          "state": "fail",
-          "label": "失败",
-          "detail": "网易云 · 拉流网络失败：UND_ERR_CONNECT_TIMEOUT"
+          "state": "ok",
+          "label": "7.9s",
+          "detail": "7.9s"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "2/4"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "3/4"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -1747,6 +1759,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "2/4"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/4"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/4"
         }
       ]
     },
@@ -1758,9 +1782,9 @@
       "recommended": false,
       "status": "partial",
       "status_label": "部分可用",
-      "score": 4,
+      "score": 3,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "回避聚合V0.0.1",
       "anhe_path": "/sources/2e8e5efc47.js",
       "download_name": "回避聚合V0.0.1.js",
@@ -1768,15 +1792,15 @@
       "platforms": [
         {
           "name": "QQ音乐",
-          "state": "ok",
-          "label": "38.8s",
-          "detail": "38.8s"
+          "state": "fail",
+          "label": "失败",
+          "detail": "QQ音乐 · 取流检测超时"
         },
         {
           "name": "网易云",
           "state": "ok",
-          "label": "6.3s",
-          "detail": "6.3s"
+          "label": "6.1s",
+          "detail": "6.1s"
         },
         {
           "name": "酷我",
@@ -1787,29 +1811,17 @@
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "1.1s",
-          "detail": "1.1s"
+          "label": "982ms",
+          "detail": "982ms"
         },
         {
           "name": "咪咕",
           "state": "ok",
-          "label": "17.9s",
-          "detail": "17.9s"
+          "label": "18.3s",
+          "detail": "18.3s"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "3/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "2/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -2049,6 +2061,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "4/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/5"
         }
       ]
     },
@@ -2060,9 +2084,9 @@
       "recommended": false,
       "status": "partial",
       "status_label": "部分可用",
-      "score": 3,
+      "score": 4,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "裤佬SVIP音源(二改整合版) v3.1.0",
       "anhe_path": "/sources/6183b6cac3.js",
       "download_name": "裤佬SVIP音源(二改整合版) v3.1.0.js",
@@ -2071,8 +2095,8 @@
         {
           "name": "网易云",
           "state": "ok",
-          "label": "790ms",
-          "detail": "790ms"
+          "label": "738ms",
+          "detail": "738ms"
         },
         {
           "name": "QQ音乐",
@@ -2082,36 +2106,24 @@
         },
         {
           "name": "酷我",
-          "state": "network_error",
-          "label": "网络异常",
-          "detail": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT"
+          "state": "ok",
+          "label": "1.8s",
+          "detail": "1.8s"
         },
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "703ms",
-          "detail": "703ms"
+          "label": "722ms",
+          "detail": "722ms"
         },
         {
           "name": "咪咕",
           "state": "ok",
-          "label": "4.1s",
-          "detail": "4.1s"
+          "label": "2.9s",
+          "detail": "2.9s"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "unavailable",
@@ -2351,6 +2363,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "3/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/5"
         }
       ]
     },
@@ -2364,7 +2388,7 @@
       "status_label": "部分可用",
       "score": 4,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "星尘音源 V1.1.0",
       "anhe_path": "/sources/6f254c802c.js",
       "download_name": "星尘音源 V1.1.0.js",
@@ -2373,20 +2397,20 @@
         {
           "name": "QQ音乐",
           "state": "ok",
-          "label": "13.2s",
-          "detail": "13.2s"
+          "label": "2.7s",
+          "detail": "2.7s"
         },
         {
           "name": "网易云",
           "state": "ok",
-          "label": "3.2s",
-          "detail": "3.2s"
+          "label": "2.2s",
+          "detail": "2.2s"
         },
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "2.5s",
-          "detail": "2.5s"
+          "label": "2.2s",
+          "detail": "2.2s"
         },
         {
           "name": "酷我",
@@ -2397,23 +2421,11 @@
         {
           "name": "咪咕",
           "state": "ok",
-          "label": "4.4s",
-          "detail": "4.4s"
+          "label": "2.4s",
+          "detail": "2.4s"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "4/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "4/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -2650,6 +2662,18 @@
         },
         {
           "at": "2027-01-01 04:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
           "status": "partial",
           "label": "部分可用",
           "score": "4/5"
@@ -2666,7 +2690,7 @@
       "status_label": "部分可用",
       "score": 3,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "HelloWorld音源(中秋快乐)",
       "anhe_path": "/sources/650f22588d.js",
       "download_name": "HelloWorld音源(中秋快乐).js",
@@ -2681,8 +2705,8 @@
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "2.1s",
-          "detail": "2.1s"
+          "label": "907ms",
+          "detail": "907ms"
         },
         {
           "name": "QQ音乐",
@@ -2693,14 +2717,14 @@
         {
           "name": "网易云",
           "state": "ok",
-          "label": "1.8s",
-          "detail": "1.8s"
+          "label": "1.4s",
+          "detail": "1.4s"
         },
         {
           "name": "咪咕",
           "state": "ok",
-          "label": "3.4s",
-          "detail": "3.4s"
+          "label": "2.0s",
+          "detail": "2.0s"
         },
         {
           "name": "本地",
@@ -2710,18 +2734,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "3/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "3/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -2961,6 +2973,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "3/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/5"
         }
       ]
     },
@@ -2974,7 +2998,7 @@
       "status_label": "部分可用",
       "score": 4,
       "total": 6,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "HYWmusic_公益版-lx_v1.3.2",
       "anhe_path": "/sources/190d29b415.js",
       "download_name": "HYWmusic_公益版-lx_v1.3.2.js",
@@ -2983,14 +3007,14 @@
         {
           "name": "酷我",
           "state": "ok",
-          "label": "1.7s",
-          "detail": "1.7s"
+          "label": "2.1s",
+          "detail": "2.1s"
         },
         {
           "name": "QQ音乐",
           "state": "ok",
-          "label": "1.1s",
-          "detail": "1.1s"
+          "label": "951ms",
+          "detail": "951ms"
         },
         {
           "name": "酷狗",
@@ -3001,8 +3025,8 @@
         {
           "name": "网易云",
           "state": "ok",
-          "label": "1.3s",
-          "detail": "1.3s"
+          "label": "1.9s",
+          "detail": "1.9s"
         },
         {
           "name": "咪咕",
@@ -3031,23 +3055,11 @@
         {
           "name": "汽水",
           "state": "ok",
-          "label": "14.1s",
-          "detail": "14.1s"
+          "label": "3.3s",
+          "detail": "3.3s"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "4/6"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "4/6"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -3287,6 +3299,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "4/6"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/6"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/6"
         }
       ]
     },
@@ -3298,9 +3322,9 @@
       "recommended": false,
       "status": "partial",
       "status_label": "部分可用",
-      "score": 1,
+      "score": 5,
       "total": 6,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "小Q_lxgateway聚合音源",
       "anhe_path": "/sources/4b451a5c8d.js",
       "download_name": "小Q_lxgateway聚合音源.js",
@@ -3308,33 +3332,33 @@
       "platforms": [
         {
           "name": "酷我",
-          "state": "fail",
-          "label": "失败",
-          "detail": "酷我 · 取流检测失败：HTTP 502"
+          "state": "ok",
+          "label": "13.9s",
+          "detail": "13.9s"
         },
         {
           "name": "酷狗",
-          "state": "fail",
-          "label": "失败",
-          "detail": "酷狗 · 取流检测失败：HTTP 502"
+          "state": "ok",
+          "label": "12.9s",
+          "detail": "12.9s"
         },
         {
           "name": "QQ音乐",
           "state": "fail",
           "label": "失败",
-          "detail": "QQ音乐 · 取流检测失败：HTTP 502"
+          "detail": "QQ音乐 · 取流检测超时"
         },
         {
           "name": "网易云",
           "state": "ok",
-          "label": "1.7s",
-          "detail": "1.7s"
+          "label": "2.3s",
+          "detail": "2.3s"
         },
         {
           "name": "咪咕",
-          "state": "fail",
-          "label": "失败",
-          "detail": "咪咕 · 取流检测失败：HTTP 502"
+          "state": "ok",
+          "label": "4.9s",
+          "detail": "4.9s"
         },
         {
           "name": "喜马拉雅",
@@ -3344,9 +3368,9 @@
         },
         {
           "name": "汽水",
-          "state": "fail",
-          "label": "失败",
-          "detail": "汽水 · 取流检测失败：HTTP 502"
+          "state": "ok",
+          "label": "5.3s",
+          "detail": "5.3s"
         },
         {
           "name": "B 站",
@@ -3493,6 +3517,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "1/6"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "1/6"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "5/6"
         }
       ]
     },
@@ -3506,7 +3542,7 @@
       "status_label": "部分可用",
       "score": 3,
       "total": 4,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "屿溪终章修复V1",
       "anhe_path": "/sources/5b1c5dcdb2.js",
       "download_name": "屿溪终章修复V1.js",
@@ -3515,8 +3551,8 @@
         {
           "name": "网易云",
           "state": "ok",
-          "label": "617ms",
-          "detail": "617ms"
+          "label": "663ms",
+          "detail": "663ms"
         },
         {
           "name": "QQ音乐",
@@ -3527,29 +3563,17 @@
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "757ms",
-          "detail": "757ms"
+          "label": "591ms",
+          "detail": "591ms"
         },
         {
           "name": "酷我",
           "state": "ok",
-          "label": "2.1s",
-          "detail": "2.1s"
+          "label": "2.0s",
+          "detail": "2.0s"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "1/4"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/4"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -3786,6 +3810,18 @@
         },
         {
           "at": "2027-01-01 04:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/4"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/4"
+        },
+        {
+          "at": "2027-01-01 12:07",
           "status": "partial",
           "label": "部分可用",
           "score": "3/4"
@@ -3802,7 +3838,7 @@
       "status_label": "部分可用",
       "score": 3,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "拾光音源 春·谷雨",
       "anhe_path": "/sources/acefbc2aa8.js",
       "download_name": "拾光音源 春·谷雨.js",
@@ -3810,15 +3846,15 @@
       "platforms": [
         {
           "name": "网易云",
-          "state": "fail",
-          "label": "失败",
-          "detail": "网易云 · 取流检测失败：HTTP 404"
+          "state": "ok",
+          "label": "3.6s",
+          "detail": "3.6s"
         },
         {
           "name": "酷我",
           "state": "ok",
-          "label": "1.8s",
-          "detail": "1.8s"
+          "label": "3.0s",
+          "detail": "3.0s"
         },
         {
           "name": "QQ音乐",
@@ -3828,30 +3864,18 @@
         },
         {
           "name": "酷狗",
-          "state": "ok",
-          "label": "2.1s",
-          "detail": "2.1s"
+          "state": "fail",
+          "label": "失败",
+          "detail": "酷狗 · 取流检测失败"
         },
         {
           "name": "咪咕",
           "state": "ok",
-          "label": "4.3s",
-          "detail": "4.3s"
+          "label": "3.0s",
+          "detail": "3.0s"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "3/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "3/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -4088,6 +4112,18 @@
         },
         {
           "at": "2027-01-01 04:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
           "status": "partial",
           "label": "部分可用",
           "score": "3/5"
@@ -4104,7 +4140,7 @@
       "status_label": "部分可用",
       "score": 1,
       "total": 4,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "轻量音源_多源并行（网易云和咪咕挂了）",
       "anhe_path": "/sources/9d9ade935a.js",
       "download_name": "轻量音源_多源并行（网易云和咪咕挂了）.js",
@@ -4112,15 +4148,15 @@
       "platforms": [
         {
           "name": "QQ音乐",
-          "state": "ok",
-          "label": "4.1s",
-          "detail": "4.1s"
+          "state": "fail",
+          "label": "失败",
+          "detail": "QQ音乐 · 取流检测失败：HTTP 401"
         },
         {
           "name": "网易云",
-          "state": "fail",
-          "label": "失败",
-          "detail": "网易云 · 取流检测失败：HTTP 403"
+          "state": "ok",
+          "label": "2.9s",
+          "detail": "2.9s"
         },
         {
           "name": "酷我",
@@ -4136,18 +4172,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/4"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "1/4"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -4387,6 +4411,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "1/4"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "2/4"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "1/4"
         }
       ]
     },
@@ -4400,7 +4436,7 @@
       "status_label": "部分可用",
       "score": 1,
       "total": 4,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "aya音源v1.0.2（QQ无下载）",
       "anhe_path": "/sources/38a2962380.js",
       "download_name": "aya音源v1.0.2（QQ无下载）.js",
@@ -4421,29 +4457,17 @@
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "1.5s",
-          "detail": "1.5s"
+          "label": "1.3s",
+          "detail": "1.3s"
         },
         {
           "name": "咪咕",
-          "state": "network_error",
-          "label": "网络异常",
-          "detail": "取流检测网络失败：ETIMEDOUT"
+          "state": "fail",
+          "label": "失败",
+          "detail": "咪咕 · 取流检测失败"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/4"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/4"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "unavailable",
@@ -4683,6 +4707,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "1/4"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "1/4"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "1/4"
         }
       ]
     },
@@ -4696,7 +4732,7 @@
       "status_label": "部分可用",
       "score": 1,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "lx-玉宁熙1.2.5",
       "anhe_path": "/sources/e4baddc775.js",
       "download_name": "lx-玉宁熙1.2.5.js",
@@ -4723,29 +4759,17 @@
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "867ms",
-          "detail": "867ms"
+          "label": "890ms",
+          "detail": "890ms"
         },
         {
           "name": "咪咕",
           "state": "network_error",
           "label": "网络异常",
-          "detail": "取流检测网络失败：ETIMEDOUT"
+          "detail": "取流检测网络失败：UND_ERR_SOCKET"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "unavailable",
@@ -4982,6 +5006,18 @@
         },
         {
           "at": "2027-01-01 04:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "1/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "1/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
           "status": "partial",
           "label": "部分可用",
           "score": "1/5"
@@ -4998,7 +5034,7 @@
       "status_label": "部分可用",
       "score": 2,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "stellarwave-v0.0.14",
       "anhe_path": "/sources/d8bae94520.js",
       "download_name": "stellarwave-v0.0.14.js",
@@ -5013,8 +5049,8 @@
         {
           "name": "网易云",
           "state": "ok",
-          "label": "2.5s",
-          "detail": "2.5s"
+          "label": "3.0s",
+          "detail": "3.0s"
         },
         {
           "name": "酷我",
@@ -5025,8 +5061,8 @@
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "1.1s",
-          "detail": "1.1s"
+          "label": "4.3s",
+          "detail": "4.3s"
         },
         {
           "name": "咪咕",
@@ -5036,18 +5072,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "3/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "3/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -5287,6 +5311,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "2/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "2/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "2/5"
         }
       ]
     },
@@ -5300,7 +5336,7 @@
       "status_label": "检测未通过",
       "score": 0,
       "total": 4,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "幻音音源 v3",
       "anhe_path": "/sources/a00d406ace.js",
       "download_name": "幻音音源 v3.js",
@@ -5333,18 +5369,6 @@
       ],
       "history": [
         {
-          "at": "2026-12-25 12:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/4"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/4"
-        },
-        {
           "at": "2026-12-25 17:53",
           "status": "unavailable",
           "label": "检测未通过",
@@ -5583,6 +5607,18 @@
           "status": "unavailable",
           "label": "检测未通过",
           "score": "0/4"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "unavailable",
+          "label": "检测未通过",
+          "score": "0/4"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "unavailable",
+          "label": "检测未通过",
+          "score": "0/4"
         }
       ]
     },
@@ -5596,7 +5632,7 @@
       "status_label": "检测未通过",
       "score": 0,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "念心音源 v1.0.2",
       "anhe_path": "/sources/9fa2b0e808.js",
       "download_name": "念心音源 v1.0.2.js",
@@ -5618,7 +5654,7 @@
           "name": "网易云",
           "state": "fail",
           "label": "失败",
-          "detail": "网易云 · 拉流失败：HTTP 522"
+          "detail": "网易云 · 拉流失败：HTTP 403"
         },
         {
           "name": "酷我",
@@ -5634,18 +5670,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "unavailable",
@@ -5885,6 +5909,18 @@
           "status": "unavailable",
           "label": "检测未通过",
           "score": "0/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "unavailable",
+          "label": "检测未通过",
+          "score": "0/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "unavailable",
+          "label": "检测未通过",
+          "score": "0/5"
         }
       ]
     },
@@ -5898,7 +5934,7 @@
       "status_label": "部分可用",
       "score": 1,
       "total": 4,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "溯音音源_v1",
       "anhe_path": "/sources/a4ad0fc396.js",
       "download_name": "溯音音源_v1.js",
@@ -5919,8 +5955,8 @@
         {
           "name": "酷我",
           "state": "ok",
-          "label": "1.4s",
-          "detail": "1.4s"
+          "label": "1.6s",
+          "detail": "1.6s"
         },
         {
           "name": "咪咕",
@@ -5930,18 +5966,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "1/4"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/4"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "unavailable",
@@ -6178,6 +6202,18 @@
         },
         {
           "at": "2027-01-01 04:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "1/4"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "unavailable",
+          "label": "检测未通过",
+          "score": "0/4"
+        },
+        {
+          "at": "2027-01-01 12:07",
           "status": "partial",
           "label": "部分可用",
           "score": "1/4"
@@ -6190,11 +6226,11 @@
       "version": "5",
       "added": "2026-12-31",
       "recommended": false,
-      "status": "unavailable",
-      "status_label": "检测未通过",
-      "score": 0,
+      "status": "partial",
+      "status_label": "部分可用",
+      "score": 1,
       "total": 6,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "非常刀 v5",
       "anhe_path": "/sources/2ddb3474ec.js",
       "download_name": "非常刀 v5.js",
@@ -6204,7 +6240,7 @@
           "name": "网易云",
           "state": "fail",
           "label": "失败",
-          "detail": "网易云 · 取流检测失败"
+          "detail": "网易云 · 取流检测失败：HTTP 404"
         },
         {
           "name": "QQ音乐",
@@ -6214,21 +6250,21 @@
         },
         {
           "name": "酷我",
-          "state": "fail",
-          "label": "失败",
-          "detail": "酷我 · 拉流失败：HTTP 410"
+          "state": "ok",
+          "label": "842ms",
+          "detail": "842ms"
         },
         {
           "name": "酷狗",
           "state": "fail",
           "label": "失败",
-          "detail": "酷狗 · 取流检测失败：HTTP 404"
+          "detail": "酷狗 · 取流检测失败"
         },
         {
           "name": "咪咕",
           "state": "fail",
           "label": "失败",
-          "detail": "咪咕 · 取流检测失败"
+          "detail": "咪咕 · 取流检测失败：HTTP 404"
         },
         {
           "name": "汽水",
@@ -6238,18 +6274,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/6"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/6"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -6489,6 +6513,18 @@
           "status": "unavailable",
           "label": "检测未通过",
           "score": "0/6"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "unavailable",
+          "label": "检测未通过",
+          "score": "0/6"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "1/6"
         }
       ]
     },
@@ -6502,7 +6538,7 @@
       "status_label": "检测环境异常",
       "score": 0,
       "total": 6,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "YX_Music_Free",
       "anhe_path": "/sources/830f9fa2ab.js",
       "download_name": "YX_Music_Free.js",
@@ -6547,18 +6583,6 @@
       ],
       "history": [
         {
-          "at": "2026-12-25 12:07",
-          "status": "network_error",
-          "label": "检测环境异常",
-          "score": "0/6"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "network_error",
-          "label": "检测环境异常",
-          "score": "0/6"
-        },
-        {
           "at": "2026-12-25 17:53",
           "status": "network_error",
           "label": "检测环境异常",
@@ -6794,6 +6818,18 @@
         },
         {
           "at": "2027-01-01 04:07",
+          "status": "network_error",
+          "label": "检测环境异常",
+          "score": "0/6"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "network_error",
+          "label": "检测环境异常",
+          "score": "0/6"
+        },
+        {
+          "at": "2027-01-01 12:07",
           "status": "network_error",
           "label": "检测环境异常",
           "score": "0/6"
@@ -6806,11 +6842,11 @@
       "version": "11.11",
       "added": "2026-12-31",
       "recommended": false,
-      "status": "available",
-      "status_label": "可用",
-      "score": 5,
+      "status": "partial",
+      "status_label": "部分可用",
+      "score": 1,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "lx-source",
       "anhe_path": "/sources/f600412fe0.js",
       "download_name": "lx-source.js",
@@ -6818,48 +6854,36 @@
       "platforms": [
         {
           "name": "网易云",
-          "state": "ok",
-          "label": "1.2s",
-          "detail": "1.2s"
+          "state": "fail",
+          "label": "失败",
+          "detail": "网易云 · 取流检测失败"
         },
         {
           "name": "QQ音乐",
-          "state": "ok",
-          "label": "869ms",
-          "detail": "869ms"
+          "state": "fail",
+          "label": "失败",
+          "detail": "QQ音乐 · 取流检测失败"
         },
         {
           "name": "酷我",
           "state": "ok",
-          "label": "1.9s",
-          "detail": "1.9s"
+          "label": "2.5s",
+          "detail": "2.5s"
         },
         {
           "name": "酷狗",
-          "state": "ok",
-          "label": "1.2s",
-          "detail": "1.2s"
+          "state": "fail",
+          "label": "失败",
+          "detail": "酷狗 · 取流检测失败：HTTP 410"
         },
         {
           "name": "咪咕",
-          "state": "ok",
-          "label": "864ms",
-          "detail": "864ms"
+          "state": "fail",
+          "label": "失败",
+          "detail": "咪咕 · 取流检测失败：HTTP 410"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "available",
-          "label": "可用",
-          "score": "5/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "available",
-          "label": "可用",
-          "score": "5/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "available",
@@ -7099,6 +7123,18 @@
           "status": "available",
           "label": "可用",
           "score": "5/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "available",
+          "label": "可用",
+          "score": "5/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "1/5"
         }
       ]
     },
@@ -7112,7 +7148,7 @@
       "status_label": "部分可用",
       "score": 4,
       "total": 6,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "stellarwave-v4.0.2",
       "anhe_path": "/sources/89b501e4bd.js",
       "download_name": "stellarwave-v4.0.2.js",
@@ -7127,26 +7163,26 @@
         {
           "name": "网易云",
           "state": "ok",
-          "label": "1.3s",
-          "detail": "1.3s"
+          "label": "2.0s",
+          "detail": "2.0s"
         },
         {
           "name": "酷我",
           "state": "ok",
-          "label": "2.2s",
-          "detail": "2.2s"
+          "label": "2.5s",
+          "detail": "2.5s"
         },
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "2.4s",
-          "detail": "2.4s"
+          "label": "3.0s",
+          "detail": "3.0s"
         },
         {
           "name": "咪咕",
           "state": "ok",
-          "label": "29.7s",
-          "detail": "29.7s"
+          "label": "17.8s",
+          "detail": "17.8s"
         },
         {
           "name": "汽水",
@@ -7156,18 +7192,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "1/6"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "unavailable",
-          "label": "检测未通过",
-          "score": "0/6"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -7404,6 +7428,18 @@
         },
         {
           "at": "2027-01-01 04:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/6"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/6"
+        },
+        {
+          "at": "2027-01-01 12:07",
           "status": "partial",
           "label": "部分可用",
           "score": "4/6"
@@ -7438,7 +7474,7 @@
       "status_label": "部分可用",
       "score": 4,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "栖弦Dev1.1.2蛊",
       "anhe_path": "/sources/45d10645f1.js",
       "download_name": "栖弦Dev1.1.2蛊.js",
@@ -7447,20 +7483,20 @@
         {
           "name": "QQ音乐",
           "state": "ok",
-          "label": "12.7s",
-          "detail": "12.7s"
+          "label": "299ms",
+          "detail": "299ms"
         },
         {
           "name": "网易云",
           "state": "ok",
-          "label": "875ms",
-          "detail": "875ms"
+          "label": "479ms",
+          "detail": "479ms"
         },
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "1.3s",
-          "detail": "1.3s"
+          "label": "485ms",
+          "detail": "485ms"
         },
         {
           "name": "酷我",
@@ -7471,23 +7507,11 @@
         {
           "name": "咪咕",
           "state": "ok",
-          "label": "2.8s",
-          "detail": "2.8s"
+          "label": "635ms",
+          "detail": "635ms"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "4/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "4/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -7727,6 +7751,18 @@
           "status": "partial",
           "label": "部分可用",
           "score": "4/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "4/5"
         }
       ]
     },
@@ -7740,7 +7776,7 @@
       "status_label": "部分可用",
       "score": 3,
       "total": 6,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "宇宙音源 v1.0.3",
       "anhe_path": "/sources/5014830ea8.js",
       "download_name": "宇宙音源 v1.0.3.js",
@@ -7755,14 +7791,14 @@
         {
           "name": "网易云",
           "state": "ok",
-          "label": "1.3s",
-          "detail": "1.3s"
+          "label": "1.6s",
+          "detail": "1.6s"
         },
         {
           "name": "酷我",
           "state": "ok",
-          "label": "4.1s",
-          "detail": "4.1s"
+          "label": "4.5s",
+          "detail": "4.5s"
         },
         {
           "name": "酷狗",
@@ -7779,23 +7815,11 @@
         {
           "name": "汽水",
           "state": "ok",
-          "label": "3.5s",
-          "detail": "3.5s"
+          "label": "3.4s",
+          "detail": "3.4s"
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "available",
-          "label": "可用",
-          "score": "6/6"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "4/6"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -8032,6 +8056,18 @@
         },
         {
           "at": "2027-01-01 04:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/6"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "3/6"
+        },
+        {
+          "at": "2027-01-01 12:07",
           "status": "partial",
           "label": "部分可用",
           "score": "3/6"
@@ -8120,7 +8156,7 @@
       "status_label": "部分可用",
       "score": 2,
       "total": 5,
-      "checked_at": "2027-01-01 04:07",
+      "checked_at": "2027-01-01 12:07",
       "anhe_name": "独家音源-v9",
       "anhe_path": "/sources/a2536a3801.js",
       "download_name": "独家音源-v9.js",
@@ -8135,8 +8171,8 @@
         {
           "name": "酷狗",
           "state": "ok",
-          "label": "899ms",
-          "detail": "899ms"
+          "label": "1.6s",
+          "detail": "1.6s"
         },
         {
           "name": "QQ音乐",
@@ -8147,8 +8183,8 @@
         {
           "name": "网易云",
           "state": "ok",
-          "label": "752ms",
-          "detail": "752ms"
+          "label": "763ms",
+          "detail": "763ms"
         },
         {
           "name": "咪咕",
@@ -8164,18 +8200,6 @@
         }
       ],
       "history": [
-        {
-          "at": "2026-12-25 12:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "2/5"
-        },
-        {
-          "at": "2026-12-25 16:07",
-          "status": "partial",
-          "label": "部分可用",
-          "score": "2/5"
-        },
         {
           "at": "2026-12-25 17:53",
           "status": "partial",
@@ -8412,6 +8436,18 @@
         },
         {
           "at": "2027-01-01 04:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "2/5"
+        },
+        {
+          "at": "2027-01-01 08:07",
+          "status": "partial",
+          "label": "部分可用",
+          "score": "2/5"
+        },
+        {
+          "at": "2027-01-01 12:07",
           "status": "partial",
           "label": "部分可用",
           "score": "2/5"
